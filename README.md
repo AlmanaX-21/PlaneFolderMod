@@ -4,7 +4,7 @@ This mod is a very simple one. It simply adds a button next to the "Save Plane" 
 
 ## Requirements
 
-1. (Bepinex)[https://github.com/BepInEx/BepInEx/releases]: (Bepinex Installation process)[https://docs.bepinex.dev/articles/user_guide/installation/index.html]
+1. [Bepinex](https://github.com/BepInEx/BepInEx/releases): [Bepinex Installation process](https://docs.bepinex.dev/articles/user_guide/installation/index.html)
 
 ## How to install
 
